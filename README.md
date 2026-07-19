@@ -17,7 +17,7 @@ npx skills add DylXBT/claude-orchestrator-skills
 Or just one:
 
 ```bash
-npx skills add DylXBT/claude-orchestrator-skills/context-brain
+npx skills add DylXBT/claude-orchestrator-skills --skill context-brain
 ```
 
 This drops the skill(s) into your agent's skills directory (e.g. `~/.claude/skills/`). In Claude Code, type the skill name or just describe the task and Claude loads it.
@@ -31,6 +31,7 @@ This drops the skill(s) into your agent's skills directory (e.g. `~/.claude/skil
 | [`skill-author`](./skill-author) | Package a task you repeat into your own `SKILL.md` skill. |
 | [`connector-setup`](./connector-setup) | Plan a safe, least-privilege way to connect your real tools to Claude. |
 | [`pipeline-builder`](./pipeline-builder) | Break a big task into a clean pipeline where each step feeds the next. |
+| [`xquik-signal-pipeline`](./xquik-signal-pipeline) | Turn Xquik API data into a repeatable X research pipeline. |
 | [`work-engine`](./work-engine) | Stand up a repeatable brief → deliverables → report → learnings loop. |
 | [`orchestrator`](./orchestrator) | Assemble the pieces above into one system you actually run. |
 
